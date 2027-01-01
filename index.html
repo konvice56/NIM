@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="cs">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fff7ed">
+  <meta name="description" content="NIM — dětská strategická hra pro Android. Hraj proti počítači nebo na jednom telefonu ve dvou.">
+  <title>NIM — hra pro Android</title>
+  <link rel="stylesheet" href="./style.css">
+  <script src="./config.js" defer></script>
+  <script src="./script.js" defer></script>
+</head>
+<body>
+  <header class="hero" id="zacatek">
+    <nav class="nav" aria-label="Hlavní navigace">
+      <a class="brand" href="#zacatek" aria-label="NIM — začátek">
+        <span class="brand-mark" aria-hidden="true">N</span>
+        <span>NIM</span>
+      </a>
+      <a class="nav-link" href="#jak-se-hraje">Jak se hraje</a>
+      <a class="nav-link" href="#stahnout">Stáhnout</a>
+    </nav>
+
+    <div class="hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow">Hra pro Android od vala software</p>
+        <h1>Odbírej medvídky.<br><span>Proměň tah ve vítězství!</span></h1>
+        <p class="hero-text">Jednoduchá strategická hra pro jednoho nebo dva hráče. Mysli na každý tah a nezapomeň: na závěr rozhoduje poslední medvídek.</p>
+        <div class="download-entry" id="hero-download">
+          <div class="download-status">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>Ke stažení připravujeme</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-art" role="img" aria-label="Žlutí a růžoví želé medvídci u pastelové misky">
+        <span class="cloud cloud-one" aria-hidden="true"></span>
+        <span class="cloud cloud-two" aria-hidden="true"></span>
+        <div class="bears" aria-hidden="true">
+          <span class="bear bear-pink bear-one"><i></i></span>
+          <span class="bear bear-yellow bear-two"><i></i></span>
+          <span class="bear bear-mint bear-three"><i></i></span>
+          <span class="bear bear-blue bear-four"><i></i></span>
+        </div>
+        <div class="bowl" aria-hidden="true">
+          <span class="bowl-shine"></span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="rules section" id="jak-se-hraje">
+      <div class="section-heading">
+        <p class="eyebrow">Snadná pravidla</p>
+        <h2>Jak se hraje NIM</h2>
+      </div>
+
+      <div class="rule-grid">
+        <article class="rule-card card-peach">
+          <span class="step">1</span>
+          <h3>Vezmi medvídky</h3>
+          <p>Hráči se střídají a odebírají <strong>1–3 dostupné medvídky</strong>.</p>
+        </article>
+        <article class="rule-card card-mint">
+          <span class="step">2</span>
+          <h3>Přesuň a potvrď</h3>
+          <p>Přetáhněte medvídky do misky a svůj tah potvrďte <strong>dvojitým klepnutím na misku</strong>.</p>
+        </article>
+        <article class="rule-card card-lilac">
+          <span class="step">3</span>
+          <h3>Určete konec</h3>
+          <p>Vyberte pravidlo: <strong>poslední medvídek vyhrává</strong> nebo <strong>poslední medvídek prohrává</strong>.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="modes section">
+      <div class="section-heading">
+        <p class="eyebrow">Dva způsoby hraní</p>
+        <h2>Chceš výzvu nebo soupeře?</h2>
+      </div>
+
+      <div class="mode-grid">
+        <article class="mode-card">
+          <div class="mode-icon computer-icon" aria-hidden="true"><span></span></div>
+          <div>
+            <h3>Solo proti počítači</h3>
+            <p>Čtyři obtížnosti od pohodové partie až po skutečnou výzvu.</p>
+          </div>
+        </article>
+        <article class="mode-card">
+          <div class="mode-icon players-icon" aria-hidden="true"><span></span><span></span></div>
+          <div>
+            <h3>Místní dvojhra</h3>
+            <p>Hrajte na jednom telefonu sérii na <strong>tři vítězství</strong>. Začínající hráč se střídá.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="extras section">
+      <div class="extras-card">
+        <div>
+          <p class="eyebrow">Pohodová hra v tvém jazyku</p>
+          <h2>Šest jazyků a zvuky, které se dají nastavit</h2>
+        </div>
+        <div class="language-list" aria-label="Dostupné jazyky">
+          <span>Čeština</span>
+          <span>English</span>
+          <span>Deutsch</span>
+          <span>Français</span>
+          <span>Español</span>
+          <span>Italiano</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="download-section section" id="stahnout">
+      <div class="download-panel">
+        <div>
+          <p class="eyebrow">Android</p>
+          <h2>Stáhněte si NIM</h2>
+          <p class="download-copy">APK soubor bude zveřejněn po vydání nové verze.</p>
+        </div>
+        <div class="download-actions" id="download-actions">
+          <div class="download-status large">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>Ke stažení připravujeme</span>
+          </div>
+          <div id="qr-download" class="qr-download" hidden>
+            <img id="qr-image" alt="QR kód pro stažení APK" width="180" height="180">
+            <span>Naskenuj a stáhni</span>
+          </div>
+        </div>
+      </div>
+      <div class="install-guide">
+        <h3>Jak NIM nainstalovat</h3>
+        <ol>
+          <li>Stáhněte soubor APK.</li>
+          <li>Otevřete ho ve stažených souborech nebo v správci souborů.</li>
+          <li>Pokud telefon požádá, povolte instalaci z daného prohlížeče nebo správce souborů.</li>
+          <li>Potvrďte instalaci a začněte hrát.</li>
+        </ol>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <a class="brand footer-brand" href="#zacatek"><span class="brand-mark" aria-hidden="true">N</span><span>NIM</span></a>
+    <p>© vala software</p>
+  </footer>
+</body>
+</html>

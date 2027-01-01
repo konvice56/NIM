@@ -1,6 +1,6 @@
 # NIM
 
-Prezentační web pro Android hra NIM od vala software.
+Prezentační web pro Android hru NIM od vala software.
 
 ## Struktura
 
@@ -19,16 +19,18 @@ Prezentační web pro Android hra NIM od vala software.
 
 Větev `presentation` je připravená změna určená k kontrole. Nejde o automatické nasazení webu.
 
-## Přidání skutečného APK a QR kódu
+## APK a QR kód
 
-Teprve po vytvoření vydání:
+Ověřovací vydání **v1.0.2-preview.1** je dostupné v GitHub Releases. Adresa souboru APK se nastavuje pouze v `downloadUrl` v `config.js`. Tlačítka i QR kód používají stejnou adresu; QR generuje lokální knihovna, jejíž původní MIT licenci zachovává `assets/qrcode.min.js`.
+
+Při vydání nové verze:
 
 1. Vložte APK do **GitHub Releases**.
 2. Zkopírujte přímou adresu souboru APK.
 3. Tuto adresu nastavte pouze do `downloadUrl` v `config.js`.
 4. Stránka QR kód generuje lokálně z této jediné adresy.
 5. Není potřeba samostatný soubor ani druhé nastavení cíle QR kódu.
-6. Ověřte mobilní rozložení a porovnejte adresu tlačítka s obsahem naskenovaného QR kódu.
+6. Ověřte mobilní rozložení a dekódujte QR kód; jeho cíl se musí shodovat s adresou tlačítka.
 
 Dokud je `downloadUrl` prázdný, stránka zobrazí pouze stav „Ke stažení připravujeme“, bez nefunkčního tlačítka a bez QR kódu.
 

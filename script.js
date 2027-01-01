@@ -4,6 +4,11 @@
 
   if (!downloadUrl) return;
 
+  const downloadCopy = document.querySelector(".download-copy");
+  if (downloadCopy) {
+    downloadCopy.textContent = downloadCopy.dataset.availableText;
+  }
+
   document.querySelectorAll(".download-status").forEach((status) => {
     const heroEntry = status.closest("#hero-download");
 

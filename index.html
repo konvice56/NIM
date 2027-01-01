@@ -6,15 +6,17 @@
   <meta name="theme-color" content="#fff7ed">
   <meta name="description" content="NIM — dětská strategická hra pro Android. Hraj proti počítači nebo na jednom telefonu ve dvou.">
   <title>NIM — hra pro Android</title>
+  <link rel="icon" href="./assets/GummyBearIcon.png" type="image/png">
   <link rel="stylesheet" href="./style.css">
   <script src="./config.js" defer></script>
+  <script src="./assets/qrcode.min.js" defer></script>
   <script src="./script.js" defer></script>
 </head>
 <body>
   <header class="hero" id="zacatek">
     <nav class="nav" aria-label="Hlavní navigace">
       <a class="brand" href="#zacatek" aria-label="NIM — začátek">
-        <span class="brand-mark" aria-hidden="true">N</span>
+        <img class="brand-mark" src="./assets/GummyBearIcon.png" alt="" width="44" height="44">
         <span>NIM</span>
       </a>
       <a class="nav-link" href="#jak-se-hraje">Jak se hraje</a>
@@ -34,19 +36,7 @@
         </div>
       </div>
 
-      <div class="hero-art" role="img" aria-label="Žlutí a růžoví želé medvídci u pastelové misky">
-        <span class="cloud cloud-one" aria-hidden="true"></span>
-        <span class="cloud cloud-two" aria-hidden="true"></span>
-        <div class="bears" aria-hidden="true">
-          <span class="bear bear-pink bear-one"><i></i></span>
-          <span class="bear bear-yellow bear-two"><i></i></span>
-          <span class="bear bear-mint bear-three"><i></i></span>
-          <span class="bear bear-blue bear-four"><i></i></span>
-        </div>
-        <div class="bowl" aria-hidden="true">
-          <span class="bowl-shine"></span>
-        </div>
-      </div>
+      <img class="hero-icon" src="./assets/GummyBearIcon.png" alt="Roztomilý medvídek NIM" width="520" height="520">
     </div>
   </header>
 
@@ -117,6 +107,23 @@
       </div>
     </section>
 
+    <section class="gallery section" aria-labelledby="galerie-nadpis">
+      <div class="section-heading">
+        <p class="eyebrow">Z galerie hry</p>
+        <h2 id="galerie-nadpis">Takto NIM vypadají</h2>
+      </div>
+      <div class="screenshot-grid">
+        <figure>
+          <img src="./assets/NIM-hra-menu.png" alt="Snímek hry NIM se sedmdesáti medvídky a miskou" loading="lazy" width="1080" height="2280">
+          <figcaption>Hra — menu a hrací plocha</figcaption>
+        </figure>
+        <figure>
+          <img src="./assets/NIM-dvojhra.png" alt="Snímek místní dvojhry NIM na jednom telefonu" loading="lazy" width="1080" height="2280">
+          <figcaption>Místní dvojhra na jednom telefonu</figcaption>
+        </figure>
+      </div>
+    </section>
+
     <section class="download-section section" id="stahnout">
       <div class="download-panel">
         <div>
@@ -130,7 +137,7 @@
             <span>Ke stažení připravujeme</span>
           </div>
           <div id="qr-download" class="qr-download" hidden>
-            <img id="qr-image" alt="QR kód pro stažení APK" width="180" height="180">
+            <canvas id="qr-canvas" width="180" height="180" aria-label="QR kód pro stažení APK"></canvas>
             <span>Naskenuj a stáhni</span>
           </div>
         </div>

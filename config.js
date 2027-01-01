@@ -1,6 +1,4 @@
-// Jediné místo pro reálný odkaz APK/GitHub Release.
-// Po vydání souboru nastavte obě hodnoty na stejnou adresu.
+// Jediný zdroj cíle pro tlačítko Stáhnout APK i lokálně generovaný QR kód.
 window.NIM_CONFIG = {
-  downloadUrl: "",
-  qrImageUrl: ""
+  downloadUrl: ""
 };

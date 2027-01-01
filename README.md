@@ -8,7 +8,7 @@ Prezentační web pro Android hra NIM od vala software.
 - `style.css` — responzivní vzhled
 - `config.js` — jediný zdroj odkazu na APK
 - `script.js` — zobrazení tlačítka a volitelného QR kódu
-- `assets/` — budoucí ikona a screenshoty
+- `assets/` — dodaná ikona, screenshoty a lokální generátor QR kódu
 
 ## Nasazení na GitHub Pages
 
@@ -25,17 +25,21 @@ Teprve po vytvoření vydání:
 
 1. Vložte APK do **GitHub Releases**.
 2. Zkopírujte přímou adresu souboru APK.
-3. Tuto adresu nastavte do `downloadUrl` v `config.js`.
-4. Vytvořte QR kód, který vede **přesně na stejnou adresu**.
-5. QR kód uložte například jako `assets/nim-download-qr.png`.
-6. Nastavte `qrImageUrl` v `config.js` na `./assets/nim-download-qr.png`.
-7. Na skutečný soubor QR kódu a obrázek ověřte mobilní rozložení i adresu.
+3. Tuto adresu nastavte pouze do `downloadUrl` v `config.js`.
+4. Stránka QR kód generuje lokálně z této jediné adresy.
+5. Není potřeba samostatný soubor ani druhé nastavení cíle QR kódu.
+6. Ověřte mobilní rozložení a porovnejte adresu tlačítka s obsahem naskenovaného QR kódu.
 
 Dokud je `downloadUrl` prázdný, stránka zobrazí pouze stav „Ke stažení připravujeme“, bez nefunkčního tlačítka a bez QR kódu.
 
 ## Přidání ikon a screenshotů
 
-Soubory vložte do složky `assets/`. Ikonu lze očekávat například jako `assets/nim-icon.png` a screenshoty jako `assets/screenshot-1.png` apod. Tento přehled nevyplňuje údaje, velikosti ani datum vydání bez skutečných souborů.
+Aktuální soubory jsou uložené v `assets/`:
+
+- `GummyBearIcon.png` — ikona
+- `NIM-hra-menu.png` — původní screenshot menu a hrací plochy
+- `NIM-dvojhra.png` — původní screenshot místní dvojhry
+- `qrcode.min.js` — lokální generátor QR kódu
 
 ## Ověření před nasazením
 

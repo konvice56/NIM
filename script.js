@@ -1,7 +1,6 @@
 (() => {
   const config = window.NIM_CONFIG || {};
   const downloadUrl = typeof config.downloadUrl === "string" ? config.downloadUrl.trim() : "";
-  const qrImageUrl = typeof config.qrImageUrl === "string" ? config.qrImageUrl.trim() : "";
 
   if (!downloadUrl) return;
 
@@ -19,12 +18,40 @@
     }
   });
 
-  if (qrImageUrl) {
+  generateQr(downloadUrl);
+
+  function generateQr(url) {
     const qrContainer = document.getElementById("qr-download");
-    const qrImage = document.getElementById("qr-image");
-    if (qrContainer && qrImage) {
-      qrImage.src = qrImageUrl;
-      qrContainer.hidden = false;
+    const canvas = document.getElementById("qr-canvas");
+    if (!qrContainer || !canvas || typeof window.qrcode !== "function") return;
+
+    const qr = window.qrcode(0, "M");
+    qr.addData(url);
+    qr.make();
+    drawQr(canvas, qr);
+    qrContainer.hidden = false;
+  }
+
+  function drawQr(canvas, qr) {
+    const context = canvas.getContext("2d");
+    const count = qr.getModuleCount();
+    const quietZone = 4;
+    const scale = canvas.width / (count + quietZone * 2);
+    context.clearRect(0, 0, canvas.width, canvas.height);
+    context.fillStyle = "#ffffff";
+    context.fillRect(0, 0, canvas.width, canvas.height);
+    context.fillStyle = "#4a3b50";
+    for (let row = 0; row < count; row += 1) {
+      for (let column = 0; column < count; column += 1) {
+        if (qr.isDark(row, column)) {
+          context.fillRect(
+            (column + quietZone) * scale,
+            (row + quietZone) * scale,
+            Math.ceil(scale),
+            Math.ceil(scale)
+          );
+        }
+      }
     }
   }
 
